@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opportunities - Prudy's MedTech</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Prudy's MedTech</a>
+      <button id="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="opportunities.html">Opportunities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Opportunities in Biomedical Engineering</h1>
+      <p>Filter by what interests you. Click a button to see jobs, internships and study paths.</p>
+    </section>
+
+    <section>
+      <div>
+        <button class="filter-btn" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="jobs">Jobs</button>
+        <button class="filter-btn" data-filter="internship">Internships</button>
+        <button class="filter-btn" data-filter="study">Study</button>
+      </div>
+
+      <div class="products">
+        <article class="card" data-category="jobs">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600" alt="Biomedical engineer working with hospital equipment">
+          <h3>Hospital Biomedical Engineer</h3>
+          <p>Maintain MRI, X-ray and life-support machines. Work in hospitals in Ghana and abroad.</p>
+          <p><strong>Type:</strong> Job</p>
+        </article>
+
+        <article class="card" data-category="internship">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600" alt="Student learning about medical technology">
+          <h3>MedTech Internship</h3>
+          <p>6-month internship with a medical device company. Learn how devices are tested and repaired.</p>
+          <p><strong>Type:</strong> Internship</p>
+        </article>
+
+        <article class="card" data-category="study">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600" alt="University students studying together">
+          <h3>BSc Biomedical Engineering</h3>
+          <p>Study at KNUST, University of Ghana or abroad. Learn anatomy, electronics and design.</p>
+          <p><strong>Type:</strong> Study</p>
+        </article>
+
+        <article class="card" data-category="jobs">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600" alt="Woman engineer in a technology lab">
+          <h3>Research Engineer</h3>
+          <p>Join a lab developing prosthetics, smart implants and AI tools for diagnosis.</p>
+          <p><strong>Type:</strong> Job</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Prudy's MedTech. Built for students interested in healthcare technology.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
